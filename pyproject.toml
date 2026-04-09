@@ -1,0 +1,11 @@
+[project]
+name = "marcal-bolinhas-counter"
+version = "0.1.0"
+description = "Count password dots in screenshot images using OpenCV"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.4.4",
+    "opencv-python-headless>=4.13.0.92",
+    "pillow>=12.2.0",
+]
